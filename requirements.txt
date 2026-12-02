@@ -1,4 +1,4 @@
-bcrypt==5.0.0
+bcrypt==5.1.0
 cloudflare==5.10.0
 email-validator==2.4.0
 makejinja==2.9.2
