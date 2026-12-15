@@ -51,7 +51,7 @@ spec:
               # customManager in .github/renovate.json5, which matches exactly
               # the `docker://image:tag@sha256:...` shape and leaves the
               # unpinned labels below alone.
-              - "docker:docker://node:20-bookworm,node20:docker://node:20-bookworm,ubuntu-latest:docker://ghcr.io/catthehacker/ubuntu:act-20.04,ubuntu-22.04:docker://ghcr.io/catthehacker/ubuntu:act-22.04,ubuntu-24.04:docker://ghcr.io/catthehacker/ubuntu:act-24.04,nix-latest:docker://ghcr.io/joschi/forgejo-nix:latest@sha256:39dd86e4d5abf9096a0b5c919dd00d1fcc37ed7590907cdd9dc6baf4cedcb919,lix-latest:docker://ghcr.io/joschi/forgejo-lix:latest@sha256:0f460d3508675f7545e59e4a847e9c3d039152563729701c1be3a4ba6c3e9f9b"
+              - "docker:docker://node:20-bookworm,node20:docker://node:20-bookworm,ubuntu-latest:docker://ghcr.io/catthehacker/ubuntu:act-20.04,ubuntu-22.04:docker://ghcr.io/catthehacker/ubuntu:act-22.04,ubuntu-24.04:docker://ghcr.io/catthehacker/ubuntu:act-24.04,nix-latest:docker://ghcr.io/joschi/forgejo-nix:latest@sha256:c81afb7bbe01ae4aec15192a39f34d0266c68d8e85792e6563a62b7dbc7b6367,lix-latest:docker://ghcr.io/joschi/forgejo-lix:latest@sha256:0f460d3508675f7545e59e4a847e9c3d039152563729701c1be3a4ba6c3e9f9b"
             env:
               - name: RUNNER_NAME
                 valueFrom:
