@@ -174,7 +174,7 @@ spec:
               repository: ghcr.io/firecrawl/playwright-service
               # Upstream publishes only rolling tags; pin the reviewed image by
               # digest and update it alongside the Firecrawl release contract.
-              tag: latest@sha256:227ce3d8059173925a5a0697c63a1e947662cca934a609151651f578774edd5d
+              tag: latest@sha256:937fd57c1f093a2117d40ce0493bee4c9743ecc37f79564653b67425750903d6
             env:
               PORT: "3000"
               ALLOW_LOCAL_WEBHOOKS: "false"
