@@ -42,7 +42,7 @@ spec:
           app:
             image:
               repository: jesec/flood
-              tag: master@sha256:da88e5dc21ddca49fa00fd6ad091b3dd829ac8c06fac58465a88bcbc7032c086
+              tag: master@sha256:339936104c441d84f603c3d0e2b311f395fea83d1f25a767959272ffa4e4b22d
             env:
               FLOOD_OPTION_RUNDIR: /data
               FLOOD_OPTION_AUTH: none
