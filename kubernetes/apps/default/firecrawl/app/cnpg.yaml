@@ -10,7 +10,7 @@ spec:
       # Firecrawl's NuQ image is PostgreSQL 17 plus pg_cron. The project only
       # publishes a rolling tag, so keep the reviewed manifest immutable.
       # renovate: datasource=docker depName=ghcr.io/firecrawl/nuq-postgres
-      image: ghcr.io/firecrawl/nuq-postgres:latest@sha256:c2e33ff3b8d462800132cb4d9d00ea0069fb046784a85b471293931386b35fc5
+      image: ghcr.io/firecrawl/nuq-postgres:latest@sha256:2f94aba07125fde1308de08cec41f65b2cc7dd374b6b8998b9b2b1bd25f3dbd0
 ---
 apiVersion: postgresql.cnpg.io/v1
 kind: Cluster
